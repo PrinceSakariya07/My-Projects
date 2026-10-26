@@ -1,0 +1,303 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f5f7fc;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.card1 {
+    background: #fff;
+    border-radius: 18px;
+    padding: 10px 5px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+}
+
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 260px;
+}
+
+.nav ul li {
+    display: inline;
+    list-style: none;
+    margin-right: 30px;
+    font-size: 16px;
+}
+
+.nav a {
+    color: black;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav a:hover {
+    color: #1064fe;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 120px;
+    margin-right: 10px;
+    padding: 10px 18px;
+    background: #f1f3f8;
+    border-radius: 30px;
+}
+
+.search-container input {
+    width: 180px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 15px;
+}
+
+/* Main section */
+.main {
+    /*padding: 100px;*/
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.text
+{
+    width: 45%;
+    
+}
+.image
+{
+    width: 45%;
+}
+.text h2 {
+    color: #1064fe;
+}
+
+.text h1 {
+    color: rgba(0, 7, 75, 0.948);
+    font-size: 55px;
+}
+
+.text p {
+    color: black;
+    font-size: 15px;
+}
+
+.image img {
+    width: 100%;
+    /*margin-left: 175px;*/
+    border-radius: 30px;
+    animation: bounceAnimation 3s ease-in-out infinite;
+}
+
+@keyframes bounceAnimation {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-18px);
+    }
+}
+
+/* Quick access */
+.title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.title h2 {
+    margin-left: 50px;
+    font-size: 32px;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    width: 90%;
+    margin: auto;
+}
+
+.card {
+    padding: 35px 20px;
+    background: #fff;
+    border-radius: 18px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-18px);
+}
+
+.card h3 {
+    font-size: 20px;
+}
+
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    font-size: 23px;
+}
+
+.green .icon {
+    background: #2ecc71;
+}
+
+.blue .icon {
+    background: #0f62fe;
+}
+
+.yellow .icon {
+    background: #f1c40f;
+}
+
+.purple .icon {
+    background: #9b59b6;
+}
+
+.orange .icon {
+    background: #ff9800;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    padding: 22px;
+    background: #0d1b2a;
+    color: white;
+}
+
+#f2 p {
+    color: #bfc5cc;
+    font-size: 13px;
+    margin: 0;
+}
+
+#f1 {
+    display: flex;                                  
+    gap: 30px;
+}
+
+#f1 a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+#f1 a:hover {
+    color: #1064fe;
+}
+
+/* Responsiveness */
+@media (max-width: 1200px) {
+    .nav {
+        margin-left: auto;
+    }
+    .search-container {
+        margin-left: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .nav {
+        order: 3;
+        width: 100%;
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    .nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .nav ul li {
+        margin-right: 0;
+    }
+    .search-container {
+        margin-left: auto;
+    }
+    .main {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .text, .image {
+        width: 100%;
+    }
+    .image {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .card1 {
+        padding: 10px;
+        border-radius: 12px;
+    }
+    .header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .search-container {
+        width: 100%;
+        margin: 0;
+        justify-content: center;
+    }
+    .search-container input {
+        width: 100%;
+    }
+    .footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+        padding: 20px;
+    }
+    #f1 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px;
+    }
+}

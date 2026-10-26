@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Master Header -->
+    <header class="card1">
+    <div class="header">
+        <a class="brand" href="HomePage.html" aria-label="Student Hub home">
+            <img src="logo(5).png" alt="Student Hub" width="170px">
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="LoginPage.html">Login</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="Events.html">Events</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="Admin.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="search-container"> 
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search...">
+        </div>
+    <div class="profile">   
+        <i class="fa-solid fa-circle-user fa-2xl"></i>
+    </div>
+    </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-nav">
+        <div class="breadcrumbs">
+            <a href="HomePage.html"><i class="fa-solid fa-house"></i> Home</a>
+            <span>/</span>
+            <span class="current">Contact Us</span>
+        </div>
+    </div>
+
+    <!-- Page Banner -->
+    <div class="page-banner">
+        <div class="container">
+            <h1>Get In <span>Touch</span></h1>
+            <p>Have questions, suggestions or need technical support? We're here to help you anytime.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="section" id="main-content" style="padding-top: 0;">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info-card">
+                    <h2 style="font-size: 1.4rem; color: var(--text-heading); margin-bottom: 24px;">Campus Information</h2>
+                    
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--text-heading); margin-bottom: 4px;">Our Campus</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.5;">Faculty of Technology & Engineering, CHARUSAT Campus, Changa - 388421, Gujarat, India.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--text-heading); margin-bottom: 4px;">Email Support</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem;">studenthub@charusat.edu.in</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--text-heading); margin-bottom: 4px;">Student Helpdesk</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem;">+91 (02697) 265011 / 265021</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-item-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--text-heading); margin-bottom: 4px;">Office Hours</h4>
+                            <p style="color: var(--text-secondary); font-size: 0.9rem;">Monday - Friday: 9:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-card">
+                    <h2 style="font-size: 1.4rem; color: var(--text-heading); margin-bottom: 10px;">Send Us a Message</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 24px;">Fill out the form below and our team will get back to you shortly.</p>
+
+                    <form onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent successfully.'); this.reset();">
+                        <div class="form-group">
+                            <label for="contactName">Full Name</label>
+                            <input type="text" id="contactName" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" class="form-control" placeholder="Enter your CHARUSAT email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject">Subject</label>
+                            <input type="text" id="contactSubject" class="form-control" placeholder="What is this inquiry regarding?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Message</label>
+                            <textarea id="contactMessage" class="form-control" placeholder="Write your message details here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" style="padding: 13px; font-size: 1rem;">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Master Footer -->
+    <div class="footer">
+        <div id="f2">
+            <p>&copy; 2026 STUDENT HUB. All rights reserved.</p>
+        </div>
+        <div id="f1">
+            <a href="Feedback.html">Feedback</a>
+            <a href="FAQ.html">FAQ</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

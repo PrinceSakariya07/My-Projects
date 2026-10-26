@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions - StudentHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="card1">
+    <div class="header">
+        <a class="brand" href="HomePage.html" aria-label="Student Hub home">
+            <img src="logo(5).png" alt="Student Hub" width="170px">
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="LoginPage.html">Login</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="Events.html">Events</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="Admin.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="search-container"> 
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search...">
+        </div>
+    <div class="profile">   
+        <i class="fa-solid fa-circle-user fa-2xl"></i>
+    </div>
+    </div>
+    </header>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumb-nav">
+        <div class="breadcrumbs">
+            <a href="HomePage.html"><i class="fa-solid fa-house"></i> Home</a>
+            <span>/</span>
+            <span class="current">FAQ</span>
+        </div>
+    </div>
+
+    <!-- Page Banner -->
+    <div class="page-banner">
+        <div class="container">
+            <h1>Frequently Asked <span>Questions</span></h1>
+            <p>Find instant answers to common questions about student portal access, events, coursework, and university services.</p>
+        </div>
+    </div>
+
+    <!-- Main FAQ Content (Practical 4: Collapsible Accordion & Search Filter) -->
+    <main class="section" id="main-content" style="padding-top: 0;">
+        <div class="container">
+            <!-- Search bar for FAQs -->
+            <div style="max-width: 600px; margin: 0 auto 40px;">
+                <div class="input-container" style="background: var(--bg-card); border-radius: var(--radius-full); box-shadow: var(--shadow-sm); border: 1px solid var(--border-color); padding: 4px 16px;">
+                    <i class="fa-solid fa-magnifying-glass field-icon" style="left: 18px; color: var(--primary);"></i>
+                    <input type="text" id="faqSearchInput" class="form-control" placeholder="Search questions (e.g. registration, attendance, exam)..." style="border: none; background: transparent; padding-left: 36px; box-shadow: none;">
+                </div>
+            </div>
+
+            <div class="faq-accordion" id="faqContainer">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item active">
+                    <button class="faq-header" aria-expanded="true">
+                        <span><i class="fa-regular fa-circle-question" style="margin-right: 8px; color: var(--primary);"></i> How do I register for a new StudentHub account?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <p>To register, visit the <a href="register.html" style="color: var(--primary); font-weight: 600;">Student Registration page</a>, enter your Full Name, Student ID/Roll Number, CHARUSAT email, 10-digit mobile number, select your Department and Year, choose a strong password, and submit the form.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item">
+                    <button class="faq-header" aria-expanded="false">
+                        <span><i class="fa-regular fa-circle-question" style="margin-right: 8px; color: var(--primary);"></i> Where can I view my class timetable and lecture schedules?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <p>Once logged in, navigate to the <a href="dashboard.html" style="color: var(--primary); font-weight: 600;">Student Dashboard</a>. You will see today's class schedule, lab timings, and classroom allocations updated in real time.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item">
+                    <button class="faq-header" aria-expanded="false">
+                        <span><i class="fa-regular fa-circle-question" style="margin-right: 8px; color: var(--primary);"></i> How do I participate in campus workshops and hackathons?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <p>Browse through the <a href="Events.html" style="color: var(--primary); font-weight: 600;">Events page</a> to see all upcoming seminars, hackathons, and technical symposiums. Click "Quick View" to read rules and click "Register" to enroll.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item">
+                    <button class="faq-header" aria-expanded="false">
+                        <span><i class="fa-regular fa-circle-question" style="margin-right: 8px; color: var(--primary);"></i> What is the minimum attendance requirement for semester exams?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <p>According to CHARUSAT university academic regulations, students must maintain a minimum of 80% attendance in lectures and practical laboratory sessions to be eligible for university end-semester examinations.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item">
+                    <button class="faq-header" aria-expanded="false">
+                        <span><i class="fa-regular fa-circle-question" style="margin-right: 8px; color: var(--primary);"></i> What should I do if I forget my password?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <p>Click the "Forgot Password" link on the <a href="LoginPage.html" style="color: var(--primary); font-weight: 600;">Login Page</a>. Enter your registered student email ID to receive a secure password reset link or visit the FTE IT support helpdesk.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="faq-item">
+                    <button class="faq-header" aria-expanded="false">
+                        <span><i class="fa-regular fa-circle-question" style="margin-right: 8px; color: var(--primary);"></i> How do I toggle between Dark Mode and Light Mode?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <p>Click the Moon/Sun icon on the top right corner of the header. Your preference will be automatically remembered on your device for future visits using HTML5 localStorage.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Master Footer -->
+    <div class="footer">
+        <div id="f2">
+            <p>&copy; 2026 STUDENT HUB. All rights reserved.</p>
+        </div>
+        <div id="f1">
+            <a href="Feedback.html">Feedback</a>
+            <a href="FAQ.html">FAQ</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Scripts (Practical 4 Accordion & Core Features) -->
+    <script src="main.js"></script>
+    <script src="faq.js"></script>
+</body>
+</html>

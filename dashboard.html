@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Hub - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Master Header -->
+    <header class="card1">
+    <div class="header">
+        <a class="brand" href="HomePage.html" aria-label="Student Hub home">
+            <img src="logo(5).png" alt="Student Hub" width="170px">
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="LoginPage.html">Login</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="Events.html">Events</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="Admin.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="search-container"> 
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search...">
+        </div>
+    <div class="profile">   
+        <i class="fa-solid fa-circle-user fa-2xl"></i>
+    </div>
+    </div>
+    </header>
+
+    <div class="dashboard">
+
+        <section class="welcome-card">
+
+            <div>
+                <h1>Welcome back, Prince! <i class="fa-solid fa-handshake" style="color: rgb(255, 212, 59);"></i></h1>
+
+                <p>
+                    B.Tech IT - Semester 3 | Roll No: 25DIT073
+                </p>
+            </div>
+
+            <div class="user-icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <div>
+                    <p>Enrolled Courses</p>
+                    <h2>6</h2>
+                    <span>Active Courses</span>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <div>
+                    <p>Attendance</p>
+                    <h2>67%</h2>
+                    <span>This Semester</span>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-file-lines"></i>
+                </div>
+
+                <div>
+                    <p>Assignments Due</p>
+                    <h2>4</h2>
+                    <span>Pending</span>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-calendar-check"></i>
+                </div>
+
+                <div>
+                    <p>Events Registered</p>
+                    <h2>2</h2>
+                    <span>Upcoming</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recent Courses -->
+
+        <section class="courses-card">
+
+            <h2>
+                <i class="fa-solid fa-book-open"></i>
+                Recent Courses
+            </h2>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Course Name</th>
+                            <th>Instructor</th>
+                            <th>Status</th>
+                            <th>Progress</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>
+                                Data Structures & Algorithms
+                            </td>
+
+                            <td>
+                                Dr. Chintal Raval
+                            </td>
+
+                            <td>
+                                <span class="status">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td class="progress-cell">
+                                <span>75%</span>
+
+                                <div class="progress">
+                                    <div style="width: 75%;"></div>
+                                </div>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Web Development
+                            </td>
+
+                            <td>
+                                Dr. Vaibhav Matalia
+                            </td>
+
+                            <td>
+                                <span class="status">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td class="progress-cell">
+                                <span>60%</span>
+
+                                <div class="progress">
+                                    <div style="width: 60%;"></div>
+                                </div>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Discrete Mathematics
+                            </td>
+
+                            <td>
+                                Prof. Rajhesh Savaliya
+                            </td>
+
+                            <td>
+                                <span class="status">
+                                    Pending
+                                </span>
+                            </td>
+
+                            <td class="progress-cell">
+                                <span>40%</span>
+
+                                <div class="progress">
+                                    <div style="width: 40%;"></div>
+                                </div>
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                Computer Networks
+                            </td>
+
+                            <td>
+                                Dr. Radhika Patel
+                            </td>
+
+                            <td>
+                                <span class="status">
+                                    Active
+                                </span>
+                            </td>
+
+                            <td class="progress-cell">
+                                <span>70%</span>
+
+                                <div class="progress">
+                                    <div style="width: 70%;"></div>
+                                </div>
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Quick Actions -->
+
+        <section class="quick-actions">
+
+            <h2>
+                <i class="fa-solid fa-bolt"></i>
+                Quick Actions
+            </h2>
+
+
+            <div class="action-grid">
+
+                <button>
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span>View Assignments</span>
+                </button>
+
+
+                <button>
+                    <i class="fa-solid fa-download"></i>
+                    <span>Download Materials</span>
+                </button>
+
+
+                <button>
+                    <i class="fa-solid fa-message"></i>
+                    <span>Message Instructor</span>
+                </button>
+
+
+                <button>
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Schedule Meeting</span>
+                </button>
+
+            </div>
+
+        </section>
+    </div>
+
+    <!-- Master Footer -->
+    <div class="footer">
+        <div id="f2">
+            <p>&copy; 2026 STUDENT HUB. All rights reserved.</p>
+        </div>
+        <div id="f1">
+            <a href="Feedback.html">Feedback</a>
+            <a href="FAQ.html">FAQ</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </div>
+    </div>
+</body>
+</html>

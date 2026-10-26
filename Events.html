@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Hub - Events & Workshops</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Master Header -->
+    <header class="card1">
+    <div class="header">
+        <a class="brand" href="HomePage.html" aria-label="Student Hub home">
+            <img src="logo(5).png" alt="Student Hub" width="170px">
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="LoginPage.html">Login</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="Events.html">Events</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="Admin.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="search-container"> 
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search...">
+        </div>
+    <div class="profile">   
+        <i class="fa-solid fa-circle-user fa-2xl"></i>
+    </div>
+    </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-nav">
+        <div class="breadcrumbs">
+            <a href="HomePage.html"><i class="fa-solid fa-house"></i> Home</a>
+            <span>/</span>
+            <span class="current">Campus Events</span>
+        </div>
+    </div>
+
+    <!-- Page Banner -->
+    <div class="page-banner">
+        <div class="container">
+            <h1>Campus <span>Events & Workshops</span></h1>
+            <p>Participate in technical seminars, hackathons, skill bootcamps, and cultural festivals hosted at FTE CHARUSAT.</p>
+        </div>
+    </div>
+
+    <!-- Main Events Grid Section -->
+    <main class="section" id="main-content" style="padding-top: 0;">
+        <div class="container">
+            <!-- Filter Category Tabs -->
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="seminar">Seminars</button>
+                <button class="filter-btn" data-filter="hackathon">Hackathons</button>
+                <button class="filter-btn" data-filter="workshop">Workshops</button>
+                <button class="filter-btn" data-filter="exhibition">Exhibitions</button>
+            </div>
+
+            <!-- Events Grid -->
+            <div class="events-grid" id="eventsContainer">
+                <!-- Event 1 -->
+                <article class="event-card" data-category="seminar">
+                    <div class="event-card-body">
+                        <span class="event-badge-tag tag-tech">Seminar</span>
+                        <h3>Technical Seminar 2026</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 15 September 2026</span>
+                            <span><i class="fa-solid fa-location-dot"></i> FTE Seminar Hall 101</span>
+                            <span><i class="fa-regular fa-clock"></i> 10:00 AM - 01:00 PM</span>
+                        </div>
+                        <p class="event-desc">Discover the cutting-edge developments in Artificial Intelligence, Cloud Infrastructure, and Microservices architecture with keynote industry speakers.</p>
+                        <div class="event-card-footer">
+                            <button class="btn btn-secondary btn-sm" data-open-modal="true" data-modal-title="Technical Seminar 2026" data-modal-content="<p><strong>Speaker:</strong> Senior AI Researcher from Google</p><p><strong>Venue:</strong> Seminar Hall 101</p><p><strong>Date & Time:</strong> 15 September 2026, 10:00 AM</p><p><strong>Perks:</strong> Certificate of Participation, Networking, High Tea.</p>">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                            <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Event 2 -->
+                <article class="event-card" data-category="hackathon">
+                    <div class="event-card-body">
+                        <span class="event-badge-tag tag-hackathon">Hackathon</span>
+                        <h3>CHARUSAT Hackathon 2026</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 25 September 2026</span>
+                            <span><i class="fa-solid fa-location-dot"></i> Central Computer Labs</span>
+                            <span><i class="fa-regular fa-clock"></i> 24-Hour Non-stop</span>
+                        </div>
+                        <p class="event-desc">Collaborate in teams of 2 to 4 to design, build, and pitch innovative solutions for healthtech, edtech, and sustainable energy.</p>
+                        <div class="event-card-footer">
+                            <button class="btn btn-secondary btn-sm" data-open-modal="true" data-modal-title="CHARUSAT Hackathon 2026" data-modal-content="<p><strong>Total Prize Pool:</strong> ₹50,000 INR</p><p><strong>Eligibility:</strong> All FTE CHARUSAT Students</p><p><strong>Mentorship:</strong> Top Industry Advisors</p><p>Meals and beverages provided throughout the event.</p>">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                            <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Event 3 -->
+                <article class="event-card" data-category="workshop">
+                    <div class="event-card-body">
+                        <span class="event-badge-tag tag-workshop">Workshop</span>
+                        <h3>Web Development Workshop</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 05 October 2026</span>
+                            <span><i class="fa-solid fa-location-dot"></i> Web Tech Lab 204</span>
+                            <span><i class="fa-regular fa-clock"></i> 02:00 PM - 05:00 PM</span>
+                        </div>
+                        <p class="event-desc">Hands-on coding boot camp focusing on modern Semantic HTML5, CSS Grid/Flexbox UI design, JavaScript DOM interactions, and REST integration.</p>
+                        <div class="event-card-footer">
+                            <button class="btn btn-secondary btn-sm" data-open-modal="true" data-modal-title="Web Development Workshop" data-modal-content="<p><strong>Course Module:</strong> ITUE203 Hands-on Bootcamp</p><p><strong>Prerequisites:</strong> Basic HTML & CSS</p><p><strong>Hands-on Labs:</strong> 3 Guided real-world projects</p><p>E-certificates issued upon practical completion.</p>">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                            <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Event 4 -->
+                <article class="event-card" data-category="exhibition">
+                    <div class="event-card-body">
+                        <span class="event-badge-tag tag-tech">Exhibition</span>
+                        <h3>Annual Project Exhibition</h3>
+                        <div class="event-meta">
+                            <span><i class="fa-regular fa-calendar"></i> 15 October 2026</span>
+                            <span><i class="fa-solid fa-location-dot"></i> University Auditorium</span>
+                            <span><i class="fa-regular fa-clock"></i> 09:00 AM - 04:00 PM</span>
+                        </div>
+                        <p class="event-desc">Explore final-year capstone engineering projects, IoT hardware models, and mobile software applications built by talented CHARUSAT engineers.</p>
+                        <div class="event-card-footer">
+                            <button class="btn btn-secondary btn-sm" data-open-modal="true" data-modal-title="Annual Project Exhibition" data-modal-content="<p><strong>Showcase:</strong> 100+ Innovative Student Prototypes</p><p><strong>Industry Evaluators:</strong> 25+ Corporate Judges</p><p>Awards for Best Innovation and Commercial Potential.</p>">
+                                <i class="fa-solid fa-eye"></i> Quick View
+                            </button>
+                            <a href="register.html" class="btn btn-primary btn-sm">Register</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Popup for Event Quick View (Practical 4) -->
+    <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-header">
+                <h3 class="modal-title" id="modalTitle">Event Information</h3>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <p>Modal content will be rendered here.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary btn-sm" onclick="document.getElementById('modalOverlay').classList.remove('active')">Close</button>
+                <a href="register.html" class="btn btn-primary btn-sm">Register for Event</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Master Footer -->
+    <div class="footer">
+        <div id="f2">
+            <p>&copy; 2026 STUDENT HUB. All rights reserved.</p>
+        </div>
+        <div id="f1">
+            <a href="Feedback.html">Feedback</a>
+            <a href="FAQ.html">FAQ</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+    <script>
+        // Category Filter Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const eventCards = document.querySelectorAll('.event-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                eventCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

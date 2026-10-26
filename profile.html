@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile - StudentHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Master Header -->
+    <header class="card1">
+    <div class="header">
+        <a class="brand" href="HomePage.html" aria-label="Student Hub home">
+            <img src="logo(5).png" alt="Student Hub" width="170px">
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="LoginPage.html">Login</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="Events.html">Events</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="Admin.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="search-container"> 
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search...">
+        </div>
+    <div class="profile">   
+        <i class="fa-solid fa-circle-user fa-2xl"></i>
+    </div>
+    </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-nav">
+        <div class="breadcrumbs">
+            <a href="HomePage.html"><i class="fa-solid fa-house"></i> Home</a>
+            <span>/</span>
+            <a href="dashboard.html">Dashboard</a>
+            <span>/</span>
+            <span class="current">Student Profile</span>
+        </div>
+    </div>
+
+    <!-- Main Profile Section -->
+    <main class="section" id="main-content">
+        <div class="container">
+            <div class="profile-layout">
+                <!-- Sidebar Card -->
+                <aside class="profile-sidebar">
+                    <div class="profile-avatar">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <h2 style="font-size: 1.4rem; color: var(--text-heading);">Prince Sakariya</h2>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem;">Student ID: 25DIT073</p>
+                    <span class="section-tag" style="margin-top: 10px; display: inline-block;">Active Student</span>
+
+                    <div style="margin-top: 25px; display: flex; flex-direction: column; gap: 10px;">
+                        <a href="dashboard.html" class="btn btn-secondary btn-sm btn-block"><i class="fa-solid fa-gauge-high"></i> Dashboard</a>
+                        <a href="Events.html" class="btn btn-secondary btn-sm btn-block"><i class="fa-solid fa-calendar-check"></i> My Events</a>
+                        <a href="Feedback.html" class="btn btn-secondary btn-sm btn-block"><i class="fa-solid fa-comment-dots"></i> Feedback</a>
+                    </div>
+                </aside>
+
+                <!-- Profile Info Card -->
+                <div class="profile-content-card">
+                    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); padding-bottom: 15px;">
+                        <h3 style="font-size: 1.3rem; color: var(--text-heading);"><i class="fa-solid fa-id-card-clip" style="color: var(--primary); margin-right: 8px;"></i> Academic Information</h3>
+                        <button class="btn btn-primary btn-sm" onclick="alert('Profile is up-to-date with CHARUSAT ERP record.');"><i class="fa-solid fa-check"></i> Verified</button>
+                    </div>
+
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <label>Full Name</label>
+                            <span>Prince Sakariya</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Student ID / Roll No</label>
+                            <span>25DIT073</span>
+                        </div>
+                        <div class="info-item">
+                            <label>University Email</label>
+                            <span>25dit073@charusat.edu.in</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Mobile Number</label>
+                            <span>+91 98765 43210</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Department / Branch</label>
+                            <span>Information Technology (IT)</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Current Semester & Year</label>
+                            <span>Semester 3 (2nd Year)</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Institute / Faculty</label>
+                            <span>CSPIT / FTE CHARUSAT</span>
+                        </div>
+                        <div class="info-item">
+                            <label>Academic CGPA</label>
+                            <span>8.84 / 10.0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Master Footer -->
+    <div class="footer">
+        <div id="f2">
+            <p>&copy; 2026 STUDENT HUB. All rights reserved.</p>
+        </div>
+        <div id="f1">
+            <a href="Feedback.html">Feedback</a>
+            <a href="FAQ.html">FAQ</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

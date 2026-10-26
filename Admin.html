@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal - StudentHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        .admin-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+        .admin-table th, .admin-table td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .admin-table th {
+            background: var(--bg-secondary);
+            color: var(--text-heading);
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Master Header -->
+    <header class="card1">
+    <div class="header">
+        <a class="brand" href="HomePage.html" aria-label="Student Hub home">
+            <img src="logo(5).png" alt="Student Hub" width="170px">
+        </a>
+        <nav class="nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="HomePage.html">Home</a></li>
+                <li><a href="register.html">Register</a></li>
+                <li><a href="LoginPage.html">Login</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="Events.html">Events</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="Admin.html">Admin</a></li>
+            </ul>
+        </nav>
+        <div class="search-container"> 
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search...">
+        </div>
+    <div class="profile">   
+        <i class="fa-solid fa-circle-user fa-2xl"></i>
+    </div>
+    </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb-nav">
+        <div class="breadcrumbs">
+            <a href="HomePage.html"><i class="fa-solid fa-house"></i> Home</a>
+            <span>/</span>
+            <span class="current">Admin Dashboard</span>
+        </div>
+    </div>
+
+    <!-- Main Admin Content -->
+    <main class="section" id="main-content">
+        <div class="container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; flex-wrap: wrap; gap: 15px;">
+                <div>
+                    <h1 style="font-size: 1.9rem; color: var(--text-heading);">Admin Management Panel</h1>
+                    <p style="color: var(--text-secondary); font-size: 0.95rem;">Monitor student registrations, workshop enrollments, and portal activity.</p>
+                </div>
+                <div style="display: flex; gap: 12px;">
+                    <button class="btn btn-primary btn-sm" onclick="alert('Exporting registered students list to CSV format...');"><i class="fa-solid fa-file-export"></i> Export CSV</button>
+                </div>
+            </div>
+
+            <!-- Stats Overview -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(16, 100, 254, 0.12); color: var(--primary);">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h4>Total Students</h4>
+                        <div class="stat-value">1,240</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(16, 185, 129, 0.12); color: var(--success);">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h4>Active Events</h4>
+                        <div class="stat-value">4 Live</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(245, 158, 11, 0.12); color: var(--warning);">
+                        <i class="fa-solid fa-comment-dots"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h4>Feedback Received</h4>
+                        <div class="stat-value">38 Entries</div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(139, 92, 246, 0.12); color: var(--secondary);">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h4>System Status</h4>
+                        <div class="stat-value" style="font-size: 1.2rem; color: var(--success);">All Systems OK</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Registrations Table (CSS Grid & Responsive Table) -->
+            <div class="about-card" style="padding: 28px;">
+                <h3 style="font-size: 1.3rem; margin-bottom: 12px;"><i class="fa-solid fa-list-check" style="color: var(--primary); margin-right: 8px;"></i> Recent Student Registrations</h3>
+                <div style="overflow-x: auto;">
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>Student ID</th>
+                                <th>Student Name</th>
+                                <th>Email</th>
+                                <th>Department</th>
+                                <th>Academic Year</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>24DIT001</td>
+                                <td>Rahul Sharma</td>
+                                <td>24dit001@charusat.edu.in</td>
+                                <td>Information Technology</td>
+                                <td>3rd Year</td>
+                                <td><span style="color: var(--success); font-weight: 600;"><i class="fa-solid fa-circle-check"></i> Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>25DIT073</td>
+                                <td>Prince Sakariya</td>
+                                <td>25dit073@charusat.edu.in</td>
+                                <td>Information Technology</td>
+                                <td>2nd Year</td>
+                                <td><span style="color: var(--success); font-weight: 600;"><i class="fa-solid fa-circle-check"></i> Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>24DCS089</td>
+                                <td>Aman Patel</td>
+                                <td>24dcs089@charusat.edu.in</td>
+                                <td>Computer Science Engineering</td>
+                                <td>3rd Year</td>
+                                <td><span style="color: var(--success); font-weight: 600;"><i class="fa-solid fa-circle-check"></i> Active</span></td>
+                            </tr>
+                            <tr>
+                                <td>25CE055</td>
+                                <td>Dhruv Patel</td>
+                                <td>25ce055@charusat.edu.in</td>
+                                <td>Information Technology</td>
+                                <td>2nd Year</td>
+                                <td><span style="color: var(--success); font-weight: 600;"><i class="fa-solid fa-circle-check"></i> Active</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Master Footer -->
+    <div class="footer">
+        <div id="f2">
+            <p>&copy; 2026 STUDENT HUB. All rights reserved.</p>
+        </div>
+        <div id="f1">
+            <a href="Feedback.html">Feedback</a>
+            <a href="FAQ.html">FAQ</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
